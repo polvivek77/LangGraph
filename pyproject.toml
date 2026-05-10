@@ -1,0 +1,17 @@
+[project]
+name = "langgraf"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "langchain",
+    "langchain-core",
+    "langchain-community",
+    "langchain-openai",
+    "openai",
+    "python-dotenv",
+    "langgraph",
+    "ipykernel>=7.2.0",
+    "jupyter>=1.1.1",
+]
